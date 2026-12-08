@@ -1,8 +1,9 @@
 /* h1 {
     color: blue;
 } */
-
-
+#backgroung{
+    background-color: lightblue;
+}
 #card {
     margin-left: auto;
     margin-right: auto;
